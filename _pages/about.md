@@ -27,4 +27,4 @@ Hello! My name is Mingyi Li.
 
 I am currently a third-year Computer Science PhD candidate at Northeastern University, working with Prof. Maitraye Das as part of the Technology, Equity, and Accessibility <a href="https://tealab.sites.northeastern.edu/" style="text-decoration: underline">(TEA)</a> lab. Prior to that, I was a Computer Science and Cognitive Science student at UC San Diego, working with Prof. Steven Dow and Prof. Jane E.
 
-My research interests lie in the intersection of <span class="accent-text">Human-Computer Interaction</span>, <span class="accent-text">Accessibility</span>, and <span class="accent-text">Creativity Support</span>. My recent work applies AI/ML techniques to make digital creative tools and content more accessible for blind and low vision people.
+My research interests lie in the intersection of <span class="accent-text">Human-Computer Interaction</span>, <span class="accent-text">Accessibility</span>, and <span class="accent-text">Creativity Support</span>. My recent work focuses on designing, building, and evaluating AI-powered systems that support creative activities across modalities.
