@@ -330,6 +330,7 @@ filtered_bibtex_keywords:
     pmid,
     poster,
     preview,
+    preview_alt,
     selected,
     slides,
     supp,
